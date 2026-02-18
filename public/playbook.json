@@ -1,0 +1,482 @@
+{
+    "metadata": {
+        "title": "Commerce Buddy System Protocol",
+        "version": "1.0.0",
+        "description": "Complete strategic framework for transitioning from raw market data to absolute scale in 7 distinct phases",
+        "lastUpdated": "2026-02-11"
+    },
+    "introduction": {
+        "title": "SYSTEM PROTOCOL",
+        "subtitle": "Global Strategic Synchronization",
+        "description": "The Commerce Buddy is not just a suite of tools; it is a holistic execution framework designed to transition from raw market data to absolute scale in 7 distinct phases.",
+        "philosophy": "Each tool is a node in a larger intelligence network, designed to compound results when executed in sequence."
+    },
+    "phases": [
+        {
+            "phase": 1,
+            "id": "market_intel",
+            "title": "Market Intel",
+            "category": "Intelligence Nodes",
+            "icon": "BarChart3",
+            "color": "primary",
+            "overview": "A smart research tool to help you understand your competition and find market opportunities.",
+            "protocol": "The system analyzes your industry and competitors to show you exactly how to stand out and win more customers.",
+            "objective": "Decode market dynamics and identify untapped opportunities",
+            "howToUse": [
+                "Enter your industry and region (e.g., 'Coffee Shops in London').",
+                "Tell us about any competitors you're worried about.",
+                "Get a simple guide on their strengths, weaknesses, and how you can beat them."
+            ],
+            "outputs": [
+                "Market Opportunity Map",
+                "Customer Profiles",
+                "Winning Strategies",
+                "Success Forecasts"
+            ],
+            "keyFeatures": [
+                "Competitive analysis",
+                "Market saturation levels",
+                "Customer behavior insights",
+                "Strategic positioning recommendations"
+            ],
+            "useCases": [
+                "Entering a new market",
+                "Understanding competitor strategies",
+                "Identifying market gaps",
+                "Validating business ideas"
+            ]
+        },
+        {
+            "phase": 2,
+            "id": "productHunter",
+            "title": "Trend Scout",
+            "category": "Intelligence Nodes",
+            "icon": "TrendingUp",
+            "color": "emerald",
+            "overview": "Find hot, winning products before they go viral and everyone else starts selling them.",
+            "protocol": "We scan global marketplaces to find products that people are searching for but few stores are selling yet.",
+            "objective": "Identify high-potential products with viral trajectory",
+            "howToUse": [
+                "Select your niche (e.g., 'Pet Supplies') and your country.",
+                "Set your budget to find products you can afford to source.",
+                "Review the trend scores and profit estimates to pick your next bestseller."
+            ],
+            "outputs": [
+                "Viral Potential Score",
+                "Profit Calculator",
+                "Marketing Hooks",
+                "Competition Level"
+            ],
+            "keyFeatures": [
+                "Real-time trend analysis",
+                "Profit margin calculations",
+                "Competition assessment",
+                "Viral potential scoring"
+            ],
+            "useCases": [
+                "E-commerce product selection",
+                "Dropshipping opportunities",
+                "Inventory planning",
+                "Market trend validation"
+            ]
+        },
+        {
+            "phase": 3,
+            "id": "projectIdeas",
+            "title": "Launch Pad",
+            "category": "Intelligence Nodes",
+            "icon": "Lightbulb",
+            "color": "amber",
+            "overview": "Turn your skills and interests into a real-world project that builds your portfolio.",
+            "protocol": "This tool takes what you already know and creates a step-by-step plan for a project that will impress employers or clients.",
+            "objective": "Transform skills into executable portfolio projects",
+            "howToUse": [
+                "List the software or tools you know how to use.",
+                "Choose a topic you're interested in.",
+                "Get a list of features to build, resume-ready descriptions, and common interview questions."
+            ],
+            "outputs": [
+                "Project Roadmap",
+                "Resume Action Points",
+                "Feature Checklist",
+                "Interview Tips"
+            ],
+            "keyFeatures": [
+                "Skill-based project generation",
+                "Portfolio optimization",
+                "Interview preparation",
+                "Career advancement planning"
+            ],
+            "useCases": [
+                "Building a portfolio",
+                "Career transition",
+                "Freelance service development",
+                "Skill demonstration"
+            ]
+        },
+        {
+            "phase": 4,
+            "id": "brandArchitect",
+            "title": "Brand Builder",
+            "category": "Execution Tools",
+            "icon": "Brush",
+            "color": "violet",
+            "overview": "Everything you need to create a professional look and feel for your business in seconds.",
+            "protocol": "We create a unique identity for you, including a name, color palette, and a story that connects with your customers.",
+            "objective": "Establish cohesive brand identity and market presence",
+            "howToUse": [
+                "Tell us what your business does and the 'vibe' you want (e.g., 'Modern & Friendly').",
+                "Browse through AI-generated names and taglines.",
+                "Get a professional color palette and an inspiring story to use on your website."
+            ],
+            "outputs": [
+                "Catchy Name Ideas",
+                "Professional Color Palette",
+                "Your Brand Story",
+                "Visual Style Guide"
+            ],
+            "keyFeatures": [
+                "Brand name generation",
+                "Color psychology application",
+                "Brand narrative development",
+                "Visual identity creation"
+            ],
+            "useCases": [
+                "New business branding",
+                "Rebranding initiatives",
+                "Product line launches",
+                "Market positioning"
+            ]
+        },
+        {
+            "phase": 5,
+            "id": "scriptLab",
+            "title": "Script Pro",
+            "category": "Execution Tools",
+            "icon": "Video",
+            "color": "rose",
+            "overview": "Create viral video scripts for TikTok and Reels that keep people watching until the end.",
+            "protocol": "We use proven psychological 'hooks' to grab attention in the first 3 seconds and turn viewers into fans.",
+            "objective": "Maximize engagement through psychologically-optimized content",
+            "howToUse": [
+                "Pick your platform (TikTok/Reels) and how long you want the video to be.",
+                "Describe the product or message you want to talk about.",
+                "Get a word-for-word script with visual instructions and music suggestions."
+            ],
+            "outputs": [
+                "Scroll-Stopping Hooks",
+                "Visual Scene Guide",
+                "Music & Sound Tips",
+                "Trending Hashtags"
+            ],
+            "keyFeatures": [
+                "Attention-grabbing hooks",
+                "Platform-specific optimization",
+                "Visual storytelling guidance",
+                "Trend integration"
+            ],
+            "useCases": [
+                "Social media content creation",
+                "Product launches",
+                "Brand awareness campaigns",
+                "Viral marketing"
+            ]
+        },
+        {
+            "phase": 6,
+            "id": "adArchitect",
+            "title": "Ad Engine",
+            "category": "Execution Tools",
+            "icon": "Megaphone",
+            "color": "blue",
+            "overview": "Design high-converting ads for Facebook, Instagram, and Google without being a marketing expert.",
+            "protocol": "We create multiple versions of your ad based on what's working right now in your industry.",
+            "objective": "Deploy conversion-optimized advertising campaigns",
+            "howToUse": [
+                "Choose your goal (e.g., 'Get more sales' or 'Get more leads').",
+                "Select where you want to run the ad and your daily budget.",
+                "Copy and paste the generated ad copy and targeting ideas into your ad account."
+            ],
+            "outputs": [
+                "Multiple Ad Versions",
+                "Targeting Interests",
+                "High-Converting Copy",
+                "Success Estimates"
+            ],
+            "keyFeatures": [
+                "Multi-platform ad creation",
+                "A/B testing variations",
+                "Audience targeting",
+                "ROI optimization"
+            ],
+            "useCases": [
+                "Paid advertising campaigns",
+                "Lead generation",
+                "Product launches",
+                "Sales optimization"
+            ]
+        },
+        {
+            "phase": 7,
+            "id": "emailCampaign",
+            "title": "Email Flow",
+            "category": "Execution Tools",
+            "icon": "Mail",
+            "color": "cyan",
+            "overview": "Create automated email sequences that turn subscribers into loyal customers.",
+            "protocol": "We write professional emails that avoid the spam folder and convince people to take action.",
+            "objective": "Build automated customer nurture sequences",
+            "howToUse": [
+                "Choose your goal (e.g., 'Welcome new fans' or 'Recover lost sales').",
+                "Tell us about your offer and who you're talking to.",
+                "Get a 3-part series of emails ready to be added to your email tool."
+            ],
+            "outputs": [
+                "Catchy Subject Lines",
+                "Spam-Safe Email Body",
+                "Automated Sequence Plan",
+                "Best Sending Times"
+            ],
+            "keyFeatures": [
+                "Automated sequences",
+                "Deliverability optimization",
+                "Conversion-focused copy",
+                "Timing optimization"
+            ],
+            "useCases": [
+                "Customer onboarding",
+                "Cart abandonment recovery",
+                "Lead nurturing",
+                "Customer retention"
+            ]
+        }
+    ],
+    "supportTools": [
+        {
+            "id": "contentCalendar",
+            "title": "Content Hub",
+            "category": "System Resources",
+            "icon": "Calendar",
+            "color": "green",
+            "overview": "Never run out of social media ideas again with a month's worth of content planned for you.",
+            "protocol": "We balance your posts between helpful tips, fun content, and sales to keep your followers engaged.",
+            "objective": "Maintain consistent, engaging social media presence",
+            "howToUse": [
+                "Tell us your niche and which platforms you use (e.g., 'Instagram & LinkedIn').",
+                "Select how often you want to post.",
+                "Get a daily calendar with captions and hashtag ideas ready to go."
+            ],
+            "outputs": [
+                "30-Day Content Plan",
+                "Ready-to-Use Captions",
+                "Hashtag Strategies",
+                "Growth Tips"
+            ],
+            "keyFeatures": [
+                "Multi-platform planning",
+                "Content variety optimization",
+                "Engagement strategies",
+                "Growth tactics"
+            ],
+            "useCases": [
+                "Social media management",
+                "Brand building",
+                "Audience engagement",
+                "Content marketing"
+            ]
+        },
+        {
+            "id": "freelancer",
+            "title": "Team Scout",
+            "category": "System Resources",
+            "icon": "Users",
+            "color": "indigo",
+            "overview": "Write perfectly clear instructions so your freelancers can get the job done right the first time.",
+            "protocol": "We turn your project goals into a professional brief that experts can follow without any confusion.",
+            "objective": "Streamline team collaboration and task delegation",
+            "howToUse": [
+                "Describe the task you need help with and your budget.",
+                "Set a deadline for when you want it finished.",
+                "Use the generated brief to hire the best person on platforms like Upwork or Fiverr."
+            ],
+            "outputs": [
+                "Step-by-Step Task List",
+                "Budget Guide",
+                "Hiring Post Snippets",
+                "Success Checklist"
+            ],
+            "keyFeatures": [
+                "Clear task documentation",
+                "Budget optimization",
+                "Hiring assistance",
+                "Quality assurance"
+            ],
+            "useCases": [
+                "Outsourcing tasks",
+                "Team building",
+                "Project management",
+                "Resource allocation"
+            ]
+        },
+        {
+            "id": "competitorTactics",
+            "title": "Audit Pro",
+            "category": "System Resources",
+            "icon": "Target",
+            "color": "orange",
+            "overview": "See behind the curtain of any competitor to find out how they are getting their customers.",
+            "protocol": "We analyze their public marketing and offers to see where they are winning and where they are weak.",
+            "objective": "Extract actionable intelligence from competitor strategies",
+            "howToUse": [
+                "Enter the name or website of a competitor.",
+                "Tell us which country they are based in.",
+                "Review our report on their ads, prices, and how you can offer something better."
+            ],
+            "outputs": [
+                "Advertising Report",
+                "Better-Offer Ideas",
+                "Competitive Edge Tips",
+                "Price Comparisons"
+            ],
+            "keyFeatures": [
+                "Competitive intelligence",
+                "Marketing analysis",
+                "Pricing strategies",
+                "Differentiation opportunities"
+            ],
+            "useCases": [
+                "Competitive analysis",
+                "Market positioning",
+                "Pricing strategy",
+                "Marketing optimization"
+            ]
+        }
+    ],
+    "executionFramework": {
+        "title": "Strategic Execution Sequence",
+        "description": "The optimal path from market research to scale",
+        "sequence": [
+            {
+                "step": 1,
+                "phase": "Intelligence Gathering",
+                "tools": [
+                    "Market Intel",
+                    "Trend Scout",
+                    "Audit Pro"
+                ],
+                "objective": "Understand the market landscape and identify opportunities",
+                "duration": "1-2 weeks",
+                "keyMetrics": [
+                    "Market size",
+                    "Competition level",
+                    "Opportunity score"
+                ]
+            },
+            {
+                "step": 2,
+                "phase": "Strategic Planning",
+                "tools": [
+                    "Launch Pad",
+                    "Brand Builder"
+                ],
+                "objective": "Define your unique position and brand identity",
+                "duration": "1 week",
+                "keyMetrics": [
+                    "Brand clarity",
+                    "Positioning strength",
+                    "Visual identity"
+                ]
+            },
+            {
+                "step": 3,
+                "phase": "Content Creation",
+                "tools": [
+                    "Script Pro",
+                    "Content Hub"
+                ],
+                "objective": "Build engaging content that attracts your audience",
+                "duration": "Ongoing",
+                "keyMetrics": [
+                    "Engagement rate",
+                    "Content consistency",
+                    "Audience growth"
+                ]
+            },
+            {
+                "step": 4,
+                "phase": "Customer Acquisition",
+                "tools": [
+                    "Ad Engine",
+                    "Email Flow"
+                ],
+                "objective": "Convert awareness into customers and revenue",
+                "duration": "Ongoing",
+                "keyMetrics": [
+                    "Conversion rate",
+                    "Customer acquisition cost",
+                    "ROI"
+                ]
+            },
+            {
+                "step": 5,
+                "phase": "Scale & Optimize",
+                "tools": [
+                    "Team Scout",
+                    "All Tools"
+                ],
+                "objective": "Delegate, automate, and compound results",
+                "duration": "Ongoing",
+                "keyMetrics": [
+                    "Revenue growth",
+                    "Team efficiency",
+                    "Market share"
+                ]
+            }
+        ]
+    },
+    "bestPractices": {
+        "general": [
+            "Start with intelligence gathering before execution",
+            "Maintain brand consistency across all tools",
+            "Test multiple variations of content and ads",
+            "Track metrics to optimize performance",
+            "Iterate based on real-world feedback"
+        ],
+        "toolCombinations": [
+            {
+                "scenario": "Launching a new product",
+                "sequence": [
+                    "Market Intel",
+                    "Trend Scout",
+                    "Brand Builder",
+                    "Script Pro",
+                    "Ad Engine"
+                ]
+            },
+            {
+                "scenario": "Growing social media presence",
+                "sequence": [
+                    "Content Hub",
+                    "Script Pro",
+                    "Audit Pro"
+                ]
+            },
+            {
+                "scenario": "Building a service business",
+                "sequence": [
+                    "Market Intel",
+                    "Brand Builder",
+                    "Team Scout",
+                    "Email Flow"
+                ]
+            }
+        ]
+    },
+    "glossary": {
+        "Intelligence Nodes": "Tools focused on gathering market data and insights",
+        "Execution Tools": "Tools for creating and deploying marketing assets",
+        "System Resources": "Supporting tools for operations and optimization",
+        "Protocol": "The strategic logic behind each tool's operation",
+        "Outputs": "Deliverables generated by each tool"
+    }
+}

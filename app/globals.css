@@ -1,0 +1,472 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --font-sans: var(--font-outfit);
+  --font-outfit: var(--font-outfit);
+  --font-plus: var(--font-plus-jakarta);
+  --font-orbitron: var(--font-plus-jakarta);
+  --font-mono: var(--font-mono);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+}
+
+:root {
+  /* Elite Compact Tech Theme */
+  --background: #000000;
+  --foreground: #fcfcfc;
+
+  --card: #08080a;
+  --card-foreground: #fcfcfc;
+
+  --popover: #08080a;
+  --popover-foreground: #fcfcfc;
+
+  /* Refined Tech Palette */
+  --primary: #ffd700;
+  /* Cyber Amber */
+  --secondary: #0ea5e9;
+  --accent: #10b981;
+
+  --font-mono: var(--font-mono);
+
+  --muted: #0a0a0c;
+  --muted-foreground: #475569;
+
+  --destructive: #ff3333;
+  --destructive-foreground: #ffffff;
+
+  --border: rgba(255, 215, 0, 0.08);
+  --input: rgba(255, 255, 255, 0.02);
+  --ring: #ffd700;
+
+  --radius: 0.75rem;
+  /* Balanced rounded corners */
+
+  /* Neural Grid Colors */
+  --chart-1: #a855f7;
+  --chart-2: #22d3ee;
+  --chart-3: #f472b6;
+  --chart-4: #ff4757;
+  --chart-5: #f59e0b;
+}
+
+.dark {
+  --background: #020204;
+  --foreground: #f0f0f2;
+  --card: #0a0a0f;
+  --border: rgba(255, 255, 255, 0.08);
+  --primary: #a78bfa;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-outfit), sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-size: 11px;
+    /* Decreased from 12px */
+    line-height: 1.7;
+    /* Increased for better spacing */
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    top: -15%;
+    right: -15%;
+    width: 60%;
+    height: 60%;
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.08) 0%, transparent 75%);
+    z-index: -1;
+    pointer-events: none;
+    filter: blur(80px);
+    animation: pulse-glow 25s infinite alternate;
+  }
+
+  body::after {
+    content: "";
+    position: fixed;
+    bottom: -15%;
+    left: -15%;
+    width: 60%;
+    height: 60%;
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.07) 0%, transparent 75%);
+    z-index: -1;
+    pointer-events: none;
+    filter: blur(80px);
+    animation: pulse-glow 30s infinite alternate-reverse;
+  }
+
+  @keyframes pulse-glow {
+    0% {
+      transform: scale(0.95) translate(0, 0);
+      opacity: 0.4;
+    }
+
+    100% {
+      transform: scale(1.05) translate(3%, 3%);
+      opacity: 0.7;
+    }
+  }
+
+  /* Fix font weight rendering */
+  strong,
+  b {
+    font-weight: 700;
+  }
+
+  /* Improve heading rendering with smaller sizes */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-plus-jakarta);
+  }
+
+  h1 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    margin-bottom: 0.7rem;
+  }
+
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    margin-bottom: 0.6rem;
+  }
+
+  h4 {
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.4;
+    margin-bottom: 0.5rem;
+  }
+
+  h5 {
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.4;
+  }
+
+  h6 {
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.4;
+  }
+
+  /* Reduce paragraph and general text */
+  p {
+    font-size: 0.7rem;
+    /* 11px - further reduced */
+    line-height: 1.8;
+    /* Increased for better spacing */
+    margin-bottom: 0.7rem;
+    /* Slightly reduced */
+  }
+
+  /* Smaller labels and small text */
+  label,
+  small {
+    font-size: 0.625rem;
+    /* 10px - further reduced */
+    line-height: 1.6;
+    /* Adjusted */
+  }
+
+  /* Fix input and button fonts */
+  input,
+  button,
+  textarea,
+  select {
+    font-family: inherit;
+    font-size: 0.7rem;
+    /* 11px - further reduced */
+    line-height: 1.6;
+    /* Adjusted */
+  }
+
+  /* Reduce button text */
+  button {
+    font-size: 0.625rem;
+    /* 10px - further reduced */
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    /* Slightly increased */
+  }
+}
+
+
+/* ============== CUSTOM SCROLLBAR ============== */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--muted-foreground);
+  opacity: 0.2;
+  /* Subtler default state */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+  /* Brand interaction */
+  opacity: 1;
+}
+
+/* Firefox Support */
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--muted-foreground) transparent;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    background-color: rgba(12, 12, 12, 0.4);
+    backdrop-filter: blur(24px);
+    border: 2px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  }
+
+  .glass-glow-primary {
+    box-shadow: 0 0 50px -12px rgba(59, 130, 246, 0.3);
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+  }
+
+  .text-glow-primary {
+    text-shadow: 0 0 30px rgba(59, 130, 246, 0.5);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .premium-gradient {
+    background: radial-gradient(circle at center, rgba(59, 130, 246, 0.05) 0%, transparent 70%);
+  }
+
+  .shimmer {
+    background: linear-gradient(90deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.03) 50%,
+        transparent 100%);
+    background-size: 200% 100%;
+    animation: shimmer 2s infinite linear;
+  }
+
+  @keyframes shimmer {
+    from {
+      background-position: 200% 0;
+    }
+
+    to {
+      background-position: -200% 0;
+    }
+  }
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+/* ============== UTILITY CLASSES ============== */
+@layer utilities {
+  .glass {
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 215, 0, 0.08);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+  }
+
+  .glass-panel {
+    background: linear-gradient(135deg, rgba(255, 215, 0, 0.01) 0%, rgba(0, 0, 0, 0.9) 100%);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.01);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  }
+
+  /* HUD ANIMATIONS */
+  .animate-hud-scan {
+    animation: hud-scan 4s linear infinite;
+  }
+
+  @keyframes hud-scan {
+    0% {
+      transform: translateY(-100%);
+    }
+
+    100% {
+      transform: translateY(100%);
+    }
+  }
+
+  .tech-card-corner::before,
+  .tech-card-corner::after {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  .tech-card-corner::before {
+    top: 0;
+    left: 0;
+    border-right: 0;
+    border-bottom: 0;
+  }
+
+  .tech-card-corner::after {
+    bottom: 0;
+    right: 0;
+    border-left: 0;
+    border-top: 0;
+  }
+
+  .cyber-grid {
+    mask-image: radial-gradient(circle at center, black, transparent 95%);
+    background-image:
+      radial-gradient(rgba(255, 215, 0, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  .text-glow-amber {
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+  }
+
+  .font-tech-mono {
+    font-family: var(--font-mono);
+    letter-spacing: -0.02em;
+  }
+
+  .tech-border-glow {
+    border-color: rgba(255, 215, 0, 0.2);
+    box-shadow: 0 0 15px -5px rgba(255, 215, 0, 0.1);
+  }
+
+  .neon-glow-primary {
+    box-shadow: 0 0 20px -5px rgba(255, 215, 0, 0.15);
+  }
+
+  .neon-glow-secondary {
+    box-shadow: 0 0 50px -10px rgba(34, 211, 238, 0.6);
+  }
+
+  @keyframes spin-reverse {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(-360deg);
+    }
+  }
+
+  .animate-spin-reverse {
+    animation: spin-reverse 1.5s linear infinite;
+  }
+
+  /* COMPACT TYPOGRAPHY */
+  .text-hud {
+    font-family: var(--font-plus-jakarta);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  /* Custom Scrollbar for Protocol Docs */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 10px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(59, 130, 246, 0.3);
+    border-radius: 10px;
+    transition: background 0.3s ease;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(59, 130, 246, 0.5);
+  }
+
+  /* Firefox Scrollbar */
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(59, 130, 246, 0.3) rgba(255, 255, 255, 0.02);
+  }
+}
